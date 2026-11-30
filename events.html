@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Events – SMIU Events Portal</title>
+
+  <!-- Google Fonts preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- =========================================================
+     NAVBAR
+     ========================================================= -->
+<header>
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+        <span class="brand-text">SMIU <span class="brand-accent">Events</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="societies.html">Societies</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-sm px-4" href="register.html">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- =========================================================
+     PAGE HEADER
+     ========================================================= -->
+<section class="page-header py-5" aria-label="Page header">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb page-breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Events</li>
+      </ol>
+    </nav>
+    <h1 class="page-heading">All <span>Events</span></h1>
+    <p class="page-sub">Browse, filter, and discover every event happening across SMIU's vibrant campus calendar. Use the search and category filters below to find what interests you most.</p>
+  </div>
+</section>
+
+<!-- =========================================================
+     FILTER BAR
+     ========================================================= -->
+<section class="filter-bar py-3 sticky-top-filter" aria-label="Event filters">
+  <div class="container">
+    <div class="row g-3 align-items-center">
+      <div class="col-lg-5 col-md-6">
+        <div class="search-wrapper">
+          <i class="bi bi-search search-icon"></i>
+          <input
+            type="search"
+            id="eventSearch"
+            class="form-control search-input"
+            placeholder="Search events by title..."
+            aria-label="Search events"
+            autocomplete="off"
+          />
+        </div>
+      </div>
+      <div class="col-lg-7 col-md-6">
+        <div class="category-pills d-flex flex-wrap gap-2" id="categoryFilters" role="group" aria-label="Filter by category">
+          <button class="filter-pill active" data-category="All">All</button>
+          <button class="filter-pill" data-category="Tech &amp; Coding">Tech &amp; Coding</button>
+          <button class="filter-pill" data-category="Cultural">Cultural</button>
+          <button class="filter-pill" data-category="Sports">Sports</button>
+          <button class="filter-pill" data-category="Seminars">Seminars</button>
+          <button class="filter-pill" data-category="Business">Business</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     EVENTS GRID
+     ========================================================= -->
+<section class="events-grid-section py-5" aria-label="Events grid">
+  <div class="container">
+
+    <!-- Results meta -->
+    <div class="results-meta mb-4 d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <p class="results-count mb-0" id="resultsCount">Showing all events</p>
+      <div class="sort-wrapper d-flex align-items-center gap-2">
+        <label for="sortSelect" class="sort-label">Sort by:</label>
+        <select id="sortSelect" class="form-select form-select-sm sort-select" aria-label="Sort events">
+          <option value="date-asc">Date (Earliest)</option>
+          <option value="date-desc">Date (Latest)</option>
+          <option value="name-asc">Name (A–Z)</option>
+          <option value="name-desc">Name (Z–A)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Events grid populated by JS -->
+    <div id="eventsGrid" class="row g-4" aria-live="polite" aria-label="Events list"></div>
+
+    <!-- Empty state -->
+    <div id="emptyState" class="empty-state text-center py-5 d-none" role="status" aria-live="polite">
+      <div class="empty-icon-wrap mb-4">
+        <i class="bi bi-calendar-x empty-icon"></i>
+      </div>
+      <h3 class="empty-heading">No matching events found.</h3>
+      <p class="empty-desc text-muted">Try adjusting your search query or selecting a different category filter.</p>
+      <button class="btn btn-primary mt-3" id="resetFiltersBtn">
+        <i class="bi bi-arrow-counterclockwise me-2"></i>Reset Filters
+      </button>
+    </div>
+
+    <!-- Load more -->
+    <div class="text-center mt-5" id="loadMoreWrap">
+      <button class="btn btn-outline-primary px-5" id="loadMoreBtn">
+        <i class="bi bi-plus-circle me-2"></i>Load More Events
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     EVENT SCHEDULE TABLE
+     ========================================================= -->
+<section class="schedule-table-section py-5 bg-slate" aria-label="Full event schedule table">
+  <div class="container">
+    <div class="section-header mb-4">
+      <h2 class="section-title">Full Event <span>Schedule</span></h2>
+      <p class="section-sub">Complete at-a-glance overview of all upcoming events</p>
+    </div>
+
+    <div class="table-responsive rounded-3 shadow-sm">
+      <table class="table table-striped table-hover align-middle mb-0" id="eventsTable" aria-label="Event schedule">
+        <thead class="table-head">
+          <tr>
+            <th scope="col" class="table-th">
+              <i class="bi bi-calendar3 me-1"></i>Date
+            </th>
+            <th scope="col" class="table-th">
+              <i class="bi bi-clock me-1"></i>Time
+            </th>
+            <th scope="col" class="table-th">
+              <i class="bi bi-star me-1"></i>Event Name
+            </th>
+            <th scope="col" class="table-th">
+              <i class="bi bi-geo-alt me-1"></i>Venue
+            </th>
+            <th scope="col" class="table-th">
+              <i class="bi bi-info-circle me-1"></i>Status
+            </th>
+          </tr>
+        </thead>
+        <tbody id="eventsTableBody" aria-live="polite">
+          <!-- Populated by events.js -->
+          <tr class="table-loading-row">
+            <td colspan="5" class="text-center py-4">
+              <div class="spinner-border spinner-border-sm text-primary me-2" role="status" aria-hidden="true"></div>
+              <span class="text-muted">Loading schedule&hellip;</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Table legend -->
+    <div class="table-legend mt-3 d-flex flex-wrap gap-3">
+      <span class="legend-item">
+        <span class="legend-dot dot-upcoming"></span>Upcoming
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot dot-ongoing"></span>Ongoing
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot dot-completed"></span>Completed
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot dot-cancelled"></span>Cancelled
+      </span>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <h5 class="footer-brand">SMIU Events Portal</h5>
+        <p class="footer-desc">The official student events hub of Sindh Madressatul Islam University, managed by the Student Affairs Office.</p>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">All Events</a></li>
+          <li><a href="societies.html">Societies</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Student Affairs Office</h6>
+        <address class="footer-address">
+          <p><i class="bi bi-geo-alt me-2"></i>Aiwan-e-Tijarat Road, Karachi</p>
+          <p><i class="bi bi-envelope me-2"></i>studentaffairs@smiu.edu.pk</p>
+          <p><i class="bi bi-telephone me-2"></i>+92-21-99217501</p>
+        </address>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Follow Us</h6>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider" />
+    <p class="footer-copy">&copy; 2025 SMIU Events Portal — Student Affairs Office, Sindh Madressatul Islam University.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom Scripts -->
+<script src="js/main.js"></script>
+<script src="js/events.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>

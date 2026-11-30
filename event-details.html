@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Details – SMIU Events Portal</title>
+  <!-- Bootstrap 5.3.3 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Site Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+        <span class="brand-text">SMIU <span class="brand-accent">Events</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="societies.html">Societies</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-sm px-4" href="register.html">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== PAGE HEADER ===== -->
+<section class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="events.html">Events</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Event Details</li>
+      </ol>
+    </nav>
+    <h1 class="page-title" id="eventTitle">Event Details</h1>
+  </div>
+</section>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="py-5">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- LEFT COLUMN -->
+      <div class="col-lg-8">
+        <img
+          id="eventBanner"
+          src=""
+          alt="Event banner"
+          class="event-banner-img img-fluid rounded-3 mb-4"
+          onerror="this.src='images/events/placeholder.jpg'"
+        >
+
+        <span id="eventCategory" class="event-badge mb-3 d-inline-block"></span>
+
+        <h1 id="eventDetailTitle" class="event-detail-heading"></h1>
+
+        <p id="eventFullDesc" class="event-full-desc"></p>
+
+        <!-- Accordion -->
+        <div class="accordion event-accordion" id="eventAccordion">
+
+          <!-- Schedule -->
+          <div class="accordion-item border-0 mb-3 shadow-sm rounded-3 overflow-hidden">
+            <h2 class="accordion-header" id="scheduleHeading">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#scheduleAccordion"
+                aria-expanded="true"
+                aria-controls="scheduleAccordion"
+              >
+                <i class="bi bi-calendar-week me-2 text-accent"></i> Event Schedule
+              </button>
+            </h2>
+            <div id="scheduleAccordion" class="accordion-collapse collapse show" aria-labelledby="scheduleHeading" data-bs-parent="#eventAccordion">
+              <div class="accordion-body">
+                <div id="scheduleContent">
+                  <p class="text-muted">Loading schedule…</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Speakers -->
+          <div class="accordion-item border-0 mb-3 shadow-sm rounded-3 overflow-hidden">
+            <h2 class="accordion-header" id="speakersHeading">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#speakersAccordion"
+                aria-expanded="false"
+                aria-controls="speakersAccordion"
+              >
+                <i class="bi bi-person-video3 me-2 text-accent"></i> Speakers &amp; Guests
+              </button>
+            </h2>
+            <div id="speakersAccordion" class="accordion-collapse collapse" aria-labelledby="speakersHeading" data-bs-parent="#eventAccordion">
+              <div class="accordion-body">
+                <div id="speakersContent">
+                  <p class="text-muted">Loading speakers…</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rules -->
+          <div class="accordion-item border-0 shadow-sm rounded-3 overflow-hidden">
+            <h2 class="accordion-header" id="rulesHeading">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#rulesAccordion"
+                aria-expanded="false"
+                aria-controls="rulesAccordion"
+              >
+                <i class="bi bi-clipboard-check me-2 text-accent"></i> Participation Rules
+              </button>
+            </h2>
+            <div id="rulesAccordion" class="accordion-collapse collapse" aria-labelledby="rulesHeading" data-bs-parent="#eventAccordion">
+              <div class="accordion-body">
+                <ul id="rulesContent" class="rules-list">
+                  <li class="text-muted">Loading rules…</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /accordion -->
+
+        <!-- Success alert (shown after registration) -->
+        <div id="detailSuccessAlert" class="alert alert-success d-none mt-4" role="alert">
+          <i class="bi bi-check-circle-fill me-2"></i>
+          You have successfully registered for this event! Check your email for confirmation.
+        </div>
+      </div><!-- /col-lg-8 -->
+
+      <!-- RIGHT COLUMN — Metadata Card -->
+      <div class="col-lg-4">
+        <aside class="event-meta-card card border-0 shadow-sm sticky-top" style="top: 90px;">
+          <div class="card-body p-4">
+            <h5 class="meta-card-title mb-4">Event Information</h5>
+
+            <div class="meta-item d-flex align-items-start gap-3 mb-3">
+              <i class="bi bi-calendar3 meta-icon"></i>
+              <div>
+                <small class="text-muted d-block">Date</small>
+                <strong id="metaDate">—</strong>
+              </div>
+            </div>
+
+            <div class="meta-item d-flex align-items-start gap-3 mb-3">
+              <i class="bi bi-clock meta-icon"></i>
+              <div>
+                <small class="text-muted d-block">Time</small>
+                <strong id="metaTime">—</strong>
+              </div>
+            </div>
+
+            <div class="meta-item d-flex align-items-start gap-3 mb-3">
+              <i class="bi bi-geo-alt meta-icon"></i>
+              <div>
+                <small class="text-muted d-block">Venue</small>
+                <strong id="metaVenue">—</strong>
+              </div>
+            </div>
+
+            <div class="meta-item d-flex align-items-start gap-3 mb-3">
+              <i class="bi bi-person-badge meta-icon"></i>
+              <div>
+                <small class="text-muted d-block">Organizer</small>
+                <strong id="metaOrganizer">—</strong>
+              </div>
+            </div>
+
+            <div class="meta-item d-flex align-items-start gap-3 mb-3">
+              <i class="bi bi-tag meta-icon"></i>
+              <div>
+                <small class="text-muted d-block">Registration Fee</small>
+                <strong id="metaFee">—</strong>
+              </div>
+            </div>
+
+            <hr>
+
+            <button
+              class="btn btn-accent w-100 mt-3"
+              data-bs-toggle="modal"
+              data-bs-target="#eventRegisterModal"
+            >
+              Register Now <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+
+            <a href="events.html" class="btn btn-outline-secondary w-100 mt-2">
+              <i class="bi bi-arrow-left me-1"></i> Back to Events
+            </a>
+          </div>
+        </aside>
+      </div><!-- /col-lg-4 -->
+
+    </div><!-- /row -->
+  </div><!-- /container -->
+</main>
+
+<!-- ===== REGISTRATION MODAL ===== -->
+<div class="modal fade" id="eventRegisterModal" tabindex="-1" aria-labelledby="eventRegisterModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title fw-bold" id="eventRegisterModalLabel">
+          Register for <span id="modalEventName" class="text-accent"></span>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body pt-3">
+        <form id="eventRegisterForm" novalidate>
+
+          <!-- Full Name -->
+          <div class="mb-3">
+            <label for="regName" class="form-label">Full Name <span class="text-danger">*</span></label>
+            <input
+              type="text"
+              class="form-control"
+              id="regName"
+              placeholder="Enter your full name"
+              required
+            >
+            <span class="field-error text-danger small"></span>
+          </div>
+
+          <!-- Roll Number -->
+          <div class="mb-3">
+            <label for="regRoll" class="form-label">Roll Number <span class="text-danger">*</span></label>
+            <input
+              type="text"
+              class="form-control"
+              id="regRoll"
+              placeholder="BSE-24S-012"
+              required
+            >
+            <span class="field-error text-danger small"></span>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label for="regEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+            <input
+              type="email"
+              class="form-control"
+              id="regEmail"
+              placeholder="your@email.com"
+              required
+            >
+            <span class="field-error text-danger small"></span>
+          </div>
+
+          <!-- Department -->
+          <div class="mb-3">
+            <label for="regDept" class="form-label">Department</label>
+            <select class="form-select" id="regDept">
+              <option value="" selected>-- Select Department --</option>
+              <option value="se">Software Engineering</option>
+              <option value="cs">Computer Science</option>
+              <option value="ba">Business Administration</option>
+              <option value="ms">Media Studies</option>
+            </select>
+            <span class="field-error text-danger small"></span>
+          </div>
+
+          <div class="d-grid mt-4">
+            <button type="submit" class="btn btn-accent">
+              Confirm Registration <i class="bi bi-check-circle ms-1"></i>
+            </button>
+          </div>
+
+        </form>
+      </div><!-- /modal-body -->
+
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <h5 class="footer-brand">SMIU Events Portal</h5>
+        <p class="footer-desc">The official student events hub of Sindh Madressatul Islam University, managed by the Student Affairs Office.</p>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">All Events</a></li>
+          <li><a href="societies.html">Societies</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Student Affairs Office</h6>
+        <address class="footer-address">
+          <p><i class="bi bi-geo-alt me-2"></i>Aiwan-e-Tijarat Road, Karachi</p>
+          <p><i class="bi bi-envelope me-2"></i>studentaffairs@smiu.edu.pk</p>
+          <p><i class="bi bi-telephone me-2"></i>+92-21-99217501</p>
+        </address>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Follow Us</h6>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <p class="footer-copy">&copy; 2025 SMIU Events Portal — Student Affairs Office, Sindh Madressatul Islam University.</p>
+  </div>
+</footer>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/events.js"></script>
+<script src="js/forms.js"></script>
+
+</body>
+</html>

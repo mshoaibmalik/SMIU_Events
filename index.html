@@ -1,13 +1,50 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SMIU Events Portal – Home</title>
 
-  <!-- Google Fonts preconnect -->
+  <!-- Primary SEO Meta Tags -->
+  <title>SMIU Events | University Events, Workshops & Activities in Karachi</title>
+
+  <meta name="description"
+    content="Explore upcoming university events, workshops, seminars, sports competitions, cultural activities and student societies at Sindh Madressatul Islam University (SMIU), Karachi." />
+
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="SMIU Events Portal" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph Meta Tags (Facebook, LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SMIU Events Portal" />
+  <meta property="og:title" content="SMIU Events | University Events in Karachi" />
+  <meta property="og:description"
+    content="Discover university events, workshops, seminars, sports competitions and student activities at Sindh Madressatul Islam University, Karachi." />
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85" />
+  <meta property="og:image:alt"
+    content="University campus representing SMIU Events Portal" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SMIU Events | University Events in Karachi" />
+  <meta name="twitter:description"
+    content="Explore upcoming events, workshops, seminars and student activities at SMIU Karachi." />
+  <meta name="twitter:image"
+    content="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85" />
+
+  <!-- Performance Optimization -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+
+  <!-- Preload Hero Image -->
+  <link rel="preload" as="image"
+    href="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85" />
+
+  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <!-- Bootstrap 5.3.3 CSS -->
@@ -19,6 +56,7 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
 
 <!-- =========================================================
@@ -31,9 +69,11 @@
         <span class="brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
         <span class="brand-text">SMIU <span class="brand-accent">Events</span></span>
       </a>
+
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
+
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
@@ -52,13 +92,17 @@
 <!-- =========================================================
      HERO SECTION
      ========================================================= -->
-<section class="hero-section" aria-label="Homepage hero">
+<section class="hero-section" aria-label="SMIU university events homepage">
   <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85');"></div>
   <div class="hero-overlay"></div>
+
   <div class="container hero-content">
     <span class="hero-badge"><i class="bi bi-patch-check-fill me-2"></i>Student Affairs Office • Karachi</span>
+
     <h1 class="hero-heading">Where Campus Life<br><span class="accent-text">Comes Alive</span></h1>
+
     <p class="hero-sub">Discover hackathons, cultural nights, sports tournaments, seminars, and 40+ events that define the SMIU experience.</p>
+
     <div class="hero-actions">
       <a href="events.html" class="btn btn-accent btn-lg">Explore Events <i class="bi bi-arrow-right ms-1"></i></a>
       <a href="societies.html" class="btn btn-outline-light btn-lg">Join a Society</a>
@@ -69,7 +113,7 @@
 <!-- =========================================================
      FEATURED EVENTS CAROUSEL
      ========================================================= -->
-<section class="carousel-section py-5" aria-label="Featured events">
+<section class="carousel-section py-5" aria-label="Featured university events">
   <div class="container">
     <div class="section-header mb-4">
       <h2 class="section-title">Featured <span>Events</span></h2>
@@ -77,6 +121,7 @@
     </div>
 
     <div id="featuredCarousel" class="carousel slide rounded-3 overflow-hidden shadow" data-bs-ride="carousel" data-bs-interval="5000">
+
       <!-- Indicators -->
       <div class="carousel-indicators">
         <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -90,9 +135,10 @@
         <!-- Slide 1 -->
         <div class="carousel-item active">
           <div class="carousel-img-wrap">
-            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=85" class="d-block w-100 carousel-img" alt="Sustinovation Expo 2.0" />
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=85" class="d-block w-100 carousel-img" alt="Sustinovation Expo 2.0 at SMIU" fetchpriority="high" decoding="async" />
             <div class="carousel-img-overlay"></div>
           </div>
+
           <div class="carousel-caption carousel-caption-custom">
             <span class="event-category-badge badge-tech">Tech &amp; Coding</span>
             <h3 class="carousel-event-title">Sustinovation Expo 2.0</h3>
@@ -104,9 +150,10 @@
         <!-- Slide 2 -->
         <div class="carousel-item">
           <div class="carousel-img-wrap">
-            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=85" class="d-block w-100 carousel-img" alt="Annual Mushaira & Cultural Night" />
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=85" class="d-block w-100 carousel-img" alt="Annual Mushaira and Cultural Night at SMIU Karachi" loading="lazy" decoding="async" />
             <div class="carousel-img-overlay"></div>
           </div>
+
           <div class="carousel-caption carousel-caption-custom">
             <span class="event-category-badge badge-cultural">Cultural</span>
             <h3 class="carousel-event-title">Annual Mushaira &amp; Cultural Night</h3>
@@ -118,9 +165,10 @@
         <!-- Slide 3 -->
         <div class="carousel-item">
           <div class="carousel-img-wrap">
-            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=85" class="d-block w-100 carousel-img" alt="SMIU CodeSprint Hackathon" />
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=85" class="d-block w-100 carousel-img" alt="SMIU CodeSprint Hackathon and technology event" loading="lazy" decoding="async" />
             <div class="carousel-img-overlay"></div>
           </div>
+
           <div class="carousel-caption carousel-caption-custom">
             <span class="event-category-badge badge-tech">Tech &amp; Coding</span>
             <h3 class="carousel-event-title">SMIU CodeSprint Hackathon</h3>
@@ -136,6 +184,7 @@
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Previous</span>
       </button>
+
       <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Next</span>
@@ -160,9 +209,10 @@
       <div class="col-lg-3 col-md-6 col-12">
         <div class="event-card">
           <div class="event-card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=85" alt="Business Plan Competition" class="event-card-img" />
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=85" alt="Business Plan Competition at SMIU" class="event-card-img" loading="lazy" decoding="async" />
             <span class="event-card-category badge-business">Business</span>
           </div>
+
           <div class="event-card-body">
             <div class="event-card-date"><i class="bi bi-calendar3 me-1"></i>Feb 5, 2026</div>
             <h4 class="event-card-title">Business Plan Competition</h4>
@@ -176,9 +226,10 @@
       <div class="col-lg-3 col-md-6 col-12">
         <div class="event-card">
           <div class="event-card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=85" alt="SMIU Sports Gala" class="event-card-img" />
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=85" alt="SMIU Annual Sports Gala and university sports activities" class="event-card-img" loading="lazy" decoding="async" />
             <span class="event-card-category badge-sports">Sports</span>
           </div>
+
           <div class="event-card-body">
             <div class="event-card-date"><i class="bi bi-calendar3 me-1"></i>Feb 14, 2026</div>
             <h4 class="event-card-title">SMIU Annual Sports Gala</h4>
@@ -192,9 +243,10 @@
       <div class="col-lg-3 col-md-6 col-12">
         <div class="event-card">
           <div class="event-card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=85" alt="Leadership Seminar" class="event-card-img" />
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=85" alt="Leadership and Governance Seminar at SMIU" class="event-card-img" loading="lazy" decoding="async" />
             <span class="event-card-category badge-seminar">Seminars</span>
           </div>
+
           <div class="event-card-body">
             <div class="event-card-date"><i class="bi bi-calendar3 me-1"></i>Mar 2, 2026</div>
             <h4 class="event-card-title">Leadership &amp; Governance Seminar</h4>
@@ -208,9 +260,10 @@
       <div class="col-lg-3 col-md-6 col-12">
         <div class="event-card">
           <div class="event-card-img-wrap">
-            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85" alt="AI & ML Workshop" class="event-card-img" />
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85" alt="Artificial Intelligence and Machine Learning workshop at SMIU" class="event-card-img" loading="lazy" decoding="async" />
             <span class="event-card-category badge-tech">Tech &amp; Coding</span>
           </div>
+
           <div class="event-card-body">
             <div class="event-card-date"><i class="bi bi-calendar3 me-1"></i>Mar 18, 2026</div>
             <h4 class="event-card-title">AI &amp; Machine Learning Workshop</h4>
@@ -220,7 +273,7 @@
         </div>
       </div>
 
-    </div><!-- /.row -->
+    </div>
 
     <div class="text-center mt-5">
       <a href="events.html" class="btn btn-primary px-5">View All Events <i class="bi bi-arrow-right ms-1"></i></a>
@@ -313,10 +366,12 @@
 <footer class="site-footer">
   <div class="container">
     <div class="row g-4">
+
       <div class="col-lg-4 col-md-6">
         <h5 class="footer-brand">SMIU Events Portal</h5>
         <p class="footer-desc">The official student events hub of Sindh Madressatul Islam University, managed by the Student Affairs Office.</p>
       </div>
+
       <div class="col-lg-2 col-md-6">
         <h6 class="footer-heading">Quick Links</h6>
         <ul class="footer-links">
@@ -326,6 +381,7 @@
           <li><a href="register.html">Register</a></li>
         </ul>
       </div>
+
       <div class="col-lg-3 col-md-6">
         <h6 class="footer-heading">Student Affairs Office</h6>
         <address class="footer-address">
@@ -334,6 +390,7 @@
           <p><i class="bi bi-telephone me-2"></i>+92-21-99217501</p>
         </address>
       </div>
+
       <div class="col-lg-3 col-md-6">
         <h6 class="footer-heading">Follow Us</h6>
         <div class="social-links">
@@ -343,17 +400,22 @@
           <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
         </div>
       </div>
+
     </div>
+
     <hr class="footer-divider" />
+
     <p class="footer-copy">&copy; 2025 SMIU Events Portal — Student Affairs Office, Sindh Madressatul Islam University.</p>
   </div>
 </footer>
 
 <!-- Bootstrap Bundle JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 <!-- Custom Scripts -->
 <script src="js/main.js"></script>
 <script src="js/events.js"></script>
 <script src="js/forms.js"></script>
+
 </body>
 </html>

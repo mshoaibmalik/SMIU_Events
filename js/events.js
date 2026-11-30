@@ -17,7 +17,7 @@ const EVENTS_DATA = [
     organizer: "SMIU CS & SE Society",
     fee: "Free",
     status: "Upcoming",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=85",
     shortDesc: "An expo showcasing student innovation in sustainable technology. Present your projects, network with industry leaders, and win cash prizes.",
     fullDesc: `Sustinovation Expo 2.0 is SMIU's flagship showcase dedicated to the intersection of sustainability and technology. Building on the success of its inaugural edition, this year's expo invites students from all departments to present solutions that address real-world environmental and social challenges through cutting-edge technology.
 
@@ -60,7 +60,7 @@ Whether you're a software developer, hardware enthusiast, designer, or entrepren
     organizer: "SMIU CS & SE Society",
     fee: "Rs. 150 per person",
     status: "Open",
-    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=85",
     shortDesc: "A 16-hour non-stop competitive hackathon where teams race to build real-world software solutions from scratch.",
     fullDesc: `CodeSprint is SMIU's annual hackathon — a 16-hour intense coding marathon that challenges student developers to ideate, design, and ship a fully working software solution on a problem statement revealed at the start of the event.
 
@@ -102,7 +102,7 @@ Past CodeSprint winners have gone on to launch startups, secure internships at l
     organizer: "Student Affairs Office",
     fee: "Free",
     status: "Upcoming",
-    image: "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=800&q=85",
     shortDesc: "An enchanting evening of Urdu poetry, classical music, folk dance performances, and a vibrant cultural bazaar.",
     fullDesc: `The Annual Mushaira & Cultural Night is SMIU's most beloved cultural tradition, bringing together students, faculty, and community members for an evening that celebrates the rich heritage of Pakistan's literary and performing arts.
 
@@ -140,7 +140,7 @@ The event is free and open to all — students, faculty, alumni, and their famil
     organizer: "Sports Society",
     fee: "Rs. 500 per team",
     status: "Open",
-    image: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=800&q=85",
     shortDesc: "SMIU's most competitive departmental cricket league — 12 teams, knockout rounds, and a grand trophy final.",
     fullDesc: `The Inter-Department Cricket Tournament is the most anticipated sporting event in SMIU's academic calendar. Spanning two weekends, this T20-format tournament brings together teams representing every department of the university in a fierce but spirited contest for the coveted SMIU Cricket Shield.
 
@@ -179,7 +179,7 @@ Beyond the competition, the event promotes physical fitness, team spirit, and he
     organizer: "SMIU CS & SE Society",
     fee: "Rs. 200",
     status: "Open",
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=85",
     shortDesc: "A hands-on two-day bootcamp covering AI fundamentals, machine learning workflows, and cloud deployment on Google Cloud Platform.",
     fullDesc: `The AI & Cloud Bootcamp is an intensive, hands-on learning experience designed to equip SMIU students with practical skills in Artificial Intelligence, machine learning, and cloud computing — three of the most in-demand disciplines in today's technology industry.
 
@@ -218,7 +218,7 @@ Seats are limited to 60 participants to ensure a quality learning environment. A
     organizer: "Student Affairs Office",
     fee: "Rs. 300 per delegate",
     status: "Upcoming",
-    image: "https://images.unsplash.com/photo-1529007196863-d07650a3f0ea?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1529007196863-d07650a3f0ea?auto=format&fit=crop&w=800&q=85",
     shortDesc: "A two-day Model United Nations conference simulating global diplomatic debate across five international committees.",
     fullDesc: `The SMIU Model United Nations Conference (SMIUMUN) returns for its fourth edition, inviting students from across Pakistan to engage in simulated UN committee sessions that challenge delegates to research global issues, build consensus, and draft resolutions that reflect real-world diplomatic complexity.
 
@@ -258,7 +258,7 @@ SMIUMUN is an outstanding opportunity to develop public speaking, research, nego
     organizer: "SMIU Arts & Media Society",
     fee: "Free (competition entry: Rs. 100)",
     status: "Upcoming",
-    image: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=85",
     shortDesc: "A day-long celebration of visual storytelling featuring photo exhibitions, short film screenings, and live competition.",
     fullDesc: `The Photography & Film Fest is SMIU's creative showcase for student visual artists, filmmakers, and storytellers. Now in its second year, the festival has expanded to include an open-air gallery in the Main Courtyard, an indoor short film screening room, live photography challenges, and expert critique sessions.
 
@@ -298,7 +298,7 @@ The event is free to attend, making it accessible to all students, faculty, and 
     organizer: "SMIU Business & Entrepreneurship Society",
     fee: "Rs. 250 per team",
     status: "Open",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=85",
     shortDesc: "Pitch your startup idea to a panel of real investors and entrepreneurs, win seed funding, and earn mentorship to launch your venture.",
     fullDesc: `The SMIU Business Plan Competition is the university's premier entrepreneurship event, offering student entrepreneurs the rare opportunity to pitch their startup ideas directly to a panel of active investors, seasoned entrepreneurs, and industry executives.
 
@@ -341,7 +341,7 @@ Whether you have a fintech app, an agri-tech solution, a social enterprise, or a
     organizer: "SMIU Volunteer Corps",
     fee: "Free",
     status: "Closed",
-    image: "https://images.unsplash.com/photo-1593113630400-ea4288922559?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=85",
     shortDesc: "A university-wide volunteer day: tree planting, community clean-up, blood donation camp, and free educational sessions in nearby neighbourhoods.",
     fullDesc: `The Community Service Drive is SMIU Volunteer Corps' flagship annual event, mobilising hundreds of students for a day of impactful community engagement across Karachi. The drive reflects SMIU's institutional commitment to social responsibility and the development of civic-minded graduates.
 
@@ -382,7 +382,7 @@ This edition is closed for new registrations, but watch for the Spring 2026 Comm
     organizer: "SMIU Debating Society",
     fee: "Rs. 400 per team (external), Free (SMIU teams)",
     status: "Open",
-    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=85",
     shortDesc: "A prestigious debate tournament in British Parliamentary format, open to teams from universities across Karachi and beyond.",
     fullDesc: `The SMIU Inter-University Debate Championship is one of Karachi's most respected competitive debate events, drawing teams from universities across the city and increasingly from institutions across Pakistan. Now in its sixth consecutive year, the championship uses British Parliamentary (BP) format — the global standard for competitive debate.
 
@@ -432,7 +432,7 @@ function getCategoryClass(category) {
 /* ── Helper: safe image fallback ────────────────────────────── */
 function imgFallback(el) {
   el.onerror = null;
-  el.src = 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&auto=format&fit=crop';
+  el.src = 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=85';
 }
 
 /* ── 2. RENDER EVENTS GRID ──────────────────────────────────── */
